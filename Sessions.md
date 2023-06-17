@@ -9,6 +9,12 @@ use r3pt1s\groupsystem\session\Session;
 
 This [class](https://github.com/r3pt1s/GroupSystem/blob/main/src/r3pt1s/groupsystem/session/Session.php) contains data of a player.
 
+### PlayerGroup Classes
+
+This [class](https://github.com/r3pt1s/GroupSystem/blob/main/src/r3pt1s/groupsystem/player/PlayerRemainingGroup.php) contains data of a remaining group from a player.
+This [class](https://github.com/r3pt1s/GroupSystem/blob/main/src/r3pt1s/groupsystem/player/PlayerGroup.php) contains data of the current group from a player.
+
+
 ### Get a session
 
 To get a session of a player, you have to access the `Session` object and call the method `Session::get()`.
