@@ -1,5 +1,3 @@
-## Managing groups with GroupManager
-
 ## Get Started
 
 To manage groups through the GroupManager properly, you have to import the `GroupManager` first.
