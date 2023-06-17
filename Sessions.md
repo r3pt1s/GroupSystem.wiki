@@ -12,6 +12,7 @@ This [class](https://github.com/r3pt1s/GroupSystem/blob/main/src/r3pt1s/groupsys
 ### PlayerGroup Classes
 
 This [class](https://github.com/r3pt1s/GroupSystem/blob/main/src/r3pt1s/groupsystem/player/PlayerRemainingGroup.php) contains data of a remaining group from a player.
+
 This [class](https://github.com/r3pt1s/GroupSystem/blob/main/src/r3pt1s/groupsystem/player/PlayerGroup.php) contains data of the current group from a player.
 
 
